@@ -1,0 +1,26 @@
+# Local working docs (not part of the deliverable)
+CLAUDE.md
+IMPLEMENTATION_PLAN.md
+.claude/
+
+# Build output
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# Host tests / tooling
+test/build/
+__pycache__/
+*.pyc
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
