@@ -26,7 +26,7 @@ $(error unknown TARGET '$(TARGET)': use g474 or h723)
 endif
 
 
-INCS    := -Ikernel -Iport -Iport/armv7em -I$(BOARD) -Icpp -Ifault
+INCS    := -Ikernel -Iport -Iport/armv7em -I$(BOARD) -Icpp
 
 
 # One warning set and one codegen set for both languages: a C++ file is held to
@@ -60,7 +60,7 @@ CLEANCMD = rm -rf build
 endif
 
 SRCS_C   := $(wildcard kernel/*.c) $(wildcard port/armv7em/*.c) \
-            $(wildcard $(BOARD)/*.c) $(wildcard fault/*.c) $(wildcard apps/*.c)
+            $(wildcard $(BOARD)/*.c) $(wildcard apps/*.c)
 SRCS_CXX := $(wildcard cpp/*.cpp) $(wildcard apps/*.cpp)
 SRCS_S   := $(wildcard port/armv7em/*.S) $(wildcard $(BOARD)/*.s)
 OBJS    := $(addprefix $(BUILD)/,$(SRCS_C:.c=.o) $(SRCS_CXX:.cpp=.o) \
